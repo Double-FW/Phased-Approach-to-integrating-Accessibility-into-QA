@@ -1,0 +1,589 @@
+WCAG 2.2 A/AA Coverage Matrix for Accessibility_QA_Axe_Core_Keyboard_Test_Plan
+Purpose
+This document maps the scope of the Accessibility QA Axe-Core and Keyboard Test Plan against every WCAG 2.2 Level A and AA Success Criterion.
+
+The objective is to show:
+
+what is assessed by the plan;
+how it is assessed;
+whether coverage is direct, partial or absent;
+where additional accessibility assessment remains necessary.
+This matrix is intended to support QA planning, audit preparation, governance reviews, procurement reviews and accessibility programme management.
+
+Coverage Classification
+The classifications used in this matrix are intentionally conservative.
+
+Classification	Meaning
+Direct Coverage	The plan contains one or more explicit procedures that directly assess the criterion. Human judgement may still be required.
+Substantial Coverage	The plan contains procedures covering a significant portion of the criterion but not all relevant conditions, interpretations or exceptions.
+Partial Coverage	The plan provides evidence related to the criterion but does not assess all aspects required for conformance.
+Incidental Evidence	Some tests may reveal issues related to the criterion, but the criterion is not intentionally assessed.
+Not Covered	The criterion is not assessed by this plan.
+Outside Scope	The criterion falls outside the intended scope of this first-stage axe-core, keyboard and focus assessment approach.
+Important Interpretation Notes
+Criterion mappings identify where evidence may be gathered.
+
+A criterion shown as:
+
+Direct Coverage
+Substantial Coverage
+Partial Coverage
+must not be interpreted as complete criterion assessment unless explicitly stated.
+
+Completion of the plan does not establish WCAG conformance.
+
+Many WCAG criteria require additional assessment involving:
+
+screen reader testing;
+assistive technology behaviour;
+semantic accuracy;
+alternative-text quality;
+cognitive accessibility;
+multimedia review;
+responsive behaviour;
+mobile interaction;
+user testing;
+manual expert evaluation.
+WCAG 1.1 Perceivable
+1.1.1 Non-text Content (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-11 Images and graphical objects
+image-alt
+input-image-alt
+object-alt
+role-img-alt
+svg-img-alt
+aria-meter-name
+aria-progressbar-name
+Limitations
+
+The plan assesses the presence of required naming or alternative-text mechanisms but does not determine:
+
+alternative-text quality;
+appropriateness;
+contextual meaning;
+whether content is decorative;
+whether equivalent information is conveyed.
+Additional manual assessment required.
+
+WCAG 1.2 Time-Based Media
+1.2.1 Audio-only and Video-only (Prerecorded) (A)
+Coverage: Not Covered
+
+No procedure evaluates audio-only alternatives or video-only alternatives.
+
+1.2.2 Captions (Prerecorded) (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-15
+video-caption
+Limitations
+
+The plan verifies caption-track presence only.
+
+It does not verify:
+
+caption accuracy;
+synchronisation;
+completeness.
+1.2.3 Audio Description or Media Alternative (Prerecorded) (A)
+Coverage: Not Covered
+
+1.2.4 Captions (Live) (AA)
+Coverage: Not Covered
+
+The plan explicitly identifies live caption assessment as outstanding work.
+
+1.2.5 Audio Description (Prerecorded) (AA)
+Coverage: Not Covered
+
+WCAG 1.3 Adaptable
+1.3.1 Info and Relationships (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-01
+AUTO-02
+AUTO-03
+AUTO-04
+AUTO-07
+AUTO-08
+Experimental table-fake-caption
+Experimental p-as-heading
+Experimental td-has-header
+Limitations
+
+The plan assesses selected structural indicators only.
+
+It does not fully assess:
+
+semantic accuracy;
+reading sequence;
+visual relationships;
+grouping logic;
+instruction relationships;
+author intent.
+Comprehensive expert review remains required.
+
+1.3.2 Meaningful Sequence (A)
+Coverage: Incidental Evidence
+
+Plan Components
+
+Focus-T01
+Limitations
+
+Focus order is assessed.
+
+Reading sequence is not directly assessed.
+
+1.3.3 Sensory Characteristics (A)
+Coverage: Not Covered
+
+1.3.4 Orientation (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+Experimental css-orientation-lock
+Limitations
+
+Only limited orientation-risk detection exists.
+
+Device orientation support is not comprehensively assessed.
+
+1.3.5 Identify Input Purpose (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-10
+autocomplete-valid
+Limitations
+
+Field-purpose appropriateness remains a manual assessment activity.
+
+WCAG 1.4 Distinguishable
+1.4.1 Use of Colour (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+color-contrast
+link-in-text-block
+Limitations
+
+Not all colour-dependent meaning is assessed.
+
+Manual review remains necessary.
+
+1.4.2 Audio Control (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-15
+no-autoplay-audio
+Limitations
+
+Only selected autoplay scenarios are evaluated.
+
+1.4.3 Contrast (Minimum) (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+color-contrast
+Limitations
+
+The plan does not guarantee coverage of:
+
+gradients;
+image backgrounds;
+rendered states;
+dynamic content.
+1.4.4 Resize Text (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-13
+Limitations
+
+No complete resize-text assessment exists.
+
+1.4.5 Images of Text (AA)
+Coverage: Not Covered
+
+1.4.10 Reflow (AA)
+Coverage: Not Covered
+
+Related guidance appears in the plan, but reflow is not actually tested.
+
+1.4.11 Non-text Contrast (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+Focus-T08
+Limitations
+
+Only focus-indicator and applicable non-text visual contrast assessments are included.
+
+Comprehensive non-text contrast review remains necessary.
+
+1.4.12 Text Spacing (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+avoid-inline-spacing
+Limitations
+
+No full text-spacing override assessment is performed.
+
+1.4.13 Content on Hover or Focus (AA)
+Coverage: Direct Coverage
+
+Plan Components
+
+Focus-T09
+Limitations
+
+Hover-specific behaviour may require additional assessment.
+
+WCAG 2.1 Keyboard Accessible
+2.1.1 Keyboard (A)
+Coverage: Direct Coverage
+
+Plan Components
+
+Keyboard-T01
+Keyboard-T02
+AUTO-17 (supporting evidence)
+2.1.2 No Keyboard Trap (A)
+Coverage: Direct Coverage
+
+Plan Components
+
+Keyboard-T03
+Keyboard-T04
+2.1.4 Character Key Shortcuts (A)
+Coverage: Direct Coverage
+
+Plan Components
+
+Keyboard-T05
+WCAG 2.2 Enough Time
+2.2.1 Timing Adjustable (A)
+Coverage: Incidental Evidence
+
+Legacy timing risks may be detected.
+
+Actual time-limit assessment is not performed.
+
+2.2.2 Pause, Stop, Hide (A)
+Coverage: Incidental Evidence
+
+The plan acknowledges moving content but does not fully assess the criterion.
+
+WCAG 2.3 Seizures and Physical Reactions
+2.3.1 Three Flashes or Below Threshold (A)
+Coverage: Not Covered
+
+Explicitly recorded as outstanding work.
+
+WCAG 2.4 Navigable
+2.4.1 Bypass Blocks (A)
+Coverage: Direct Coverage
+
+Plan Components
+
+Keyboard-T06
+AUTO-04
+2.4.2 Page Titled (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-06
+document-title
+Limitations
+
+Only title presence is assessed.
+
+Title quality requires review.
+
+2.4.3 Focus Order (A)
+Coverage: Direct Coverage
+
+Plan Components
+
+Focus-T01
+Supporting Evidence
+
+Focus-T06
+Focus-T10
+Focus-T11
+2.4.4 Link Purpose (In Context) (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-05
+Limitations
+
+Purpose clarity still requires human interpretation.
+
+2.4.5 Multiple Ways (AA)
+Coverage: Not Covered
+
+2.4.6 Headings and Labels (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-03
+AUTO-08
+AUTO-10
+Limitations
+
+Descriptive quality remains largely manual.
+
+2.4.7 Focus Visible (AA)
+Coverage: Direct Coverage
+
+Plan Components
+
+Focus-T02
+Focus-T07
+2.4.11 Focus Not Obscured (Minimum) (AA)
+Coverage: Direct Coverage
+
+Plan Components
+
+Focus-T03
+WCAG 2.5 Input Modalities
+2.5.1 Pointer Gestures (A)
+Coverage: Not Covered
+
+2.5.2 Pointer Cancellation (A)
+Coverage: Not Covered
+
+2.5.3 Label in Name (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+Experimental label-content-name-mismatch
+Limitations
+
+Coverage is intentionally limited.
+
+2.5.4 Motion Actuation (A)
+Coverage: Not Covered
+
+2.5.7 Dragging Movements (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+Keyboard-T01
+Limitations
+
+The plan verifies keyboard alternatives are available.
+
+It does not fully assess all dragging requirements.
+
+2.5.8 Target Size (Minimum) (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-14
+target-size
+Limitations
+
+Rule coverage is limited and must be explicitly enabled.
+
+WCAG 3.1 Readable
+3.1.1 Language of Page (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-07
+3.1.2 Language of Parts (AA)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-07
+Limitations
+
+Human review remains necessary.
+
+WCAG 3.2 Predictable
+3.2.1 On Focus (A)
+Coverage: Direct Coverage
+
+Plan Components
+
+Focus-T04
+3.2.2 On Input (A)
+Coverage: Direct Coverage
+
+Plan Components
+
+Focus-T05
+3.2.3 Consistent Navigation (AA)
+Coverage: Not Covered
+
+3.2.4 Consistent Identification (AA)
+Coverage: Not Covered
+
+WCAG 3.3 Input Assistance
+3.3.1 Error Identification (A)
+Coverage: Incidental Evidence
+
+Form workflows are tested.
+
+Error-identification requirements are not explicitly evaluated.
+
+3.3.2 Labels or Instructions (A)
+Coverage: Partial Coverage
+
+Plan Components
+
+AUTO-08
+AUTO-10
+Limitations
+
+Instruction quality remains unassessed.
+
+3.3.3 Error Suggestion (AA)
+Coverage: Not Covered
+
+3.3.4 Error Prevention (Legal, Financial, Data) (AA)
+Coverage: Not Covered
+
+WCAG 4.1 Compatible
+4.1.2 Name, Role, Value (A)
+Coverage: Substantial Coverage
+
+Plan Components
+
+AUTO-08
+AUTO-10
+AUTO-11
+AUTO-17
+Limitations
+
+The plan provides extensive evidence but does not establish:
+
+assistive technology behaviour;
+announcements;
+state presentation;
+widget correctness;
+interaction fidelity.
+4.1.3 Status Messages (AA)
+Coverage: Not Covered
+
+The plan references announcements and dynamic updates but does not contain a dedicated assessment procedure for status messages.
+
+Additional assessment is required.
+
+Coverage Summary
+Direct Coverage
+1.4.13
+2.1.1
+2.1.2
+2.1.4
+2.4.1
+2.4.3
+2.4.7
+2.4.11
+3.2.1
+3.2.2
+Total: 10 criteria
+
+Substantial Coverage
+4.1.2
+Total: 1 criterion
+
+Partial Coverage
+1.1.1
+1.2.2
+1.3.1
+1.3.4
+1.3.5
+1.4.1
+1.4.2
+1.4.3
+1.4.4
+1.4.11
+1.4.12
+2.4.2
+2.4.4
+2.4.6
+2.5.3
+2.5.7
+2.5.8
+3.1.1
+3.1.2
+3.3.2
+Total: 20 criteria
+
+Incidental Evidence
+1.3.2
+2.2.1
+2.2.2
+3.3.1
+Total: 4 criteria
+
+Not Covered
+1.2.1
+1.2.3
+1.2.4
+1.2.5
+1.3.3
+1.4.5
+1.4.10
+2.3.1
+2.4.5
+2.5.1
+2.5.2
+2.5.4
+3.2.3
+3.2.4
+3.3.3
+3.3.4
+4.1.3
+Total: 17 criteria
+
+Conclusion
+The Accessibility QA Axe-Core and Keyboard Test Plan provides strong first-stage coverage of keyboard accessibility, focus management and a substantial portion of rule-detectable WCAG failures through axe-core. It is not a complete WCAG 2.2 assessment methodology and should be treated as a structured foundation layer within a wider accessibility assurance programme.
+
+The strongest coverage exists in:
+
+keyboard accessibility;
+focus behaviour;
+navigation;
+component naming;
+rule-detectable accessibility defects.
+The largest remaining assessment areas are:
+
+multimedia;
+cognitive and instructional requirements;
+responsive and reflow behaviour;
+pointer-specific requirements;
+status messages;
+error handling;
+assistive technology interoperability;
+semantic quality and meaning.
