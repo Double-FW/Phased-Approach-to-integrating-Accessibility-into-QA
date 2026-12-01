@@ -1,6 +1,6 @@
 # Accessibility QA plan for axe core and keyboard testing
 
-Version 1.0 · Revised 28 September 2026 · Baseline engine axe-core 4.12.1
+Version 1.0 · Baseline engine axe-core 4.12.1
 
 This plan defines a first-stage integration of accessibility testing into QA using axe-core through Playwright, supported by keyboard and focus assessment. It groups automated rules by topic, identifies what each group can establish, and connects selected findings to independent manual tests. It applies across organisations and products.
 
